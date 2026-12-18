@@ -79,4 +79,4 @@ plt.tight_layout()
 st.pyplot(fig)
 
 # 6. Thông tin người tạo ở cuối trang (chữ nhỏ)
-st.caption("Họ và tên: [Kiều Võ Tâm Như] - MSSV: [049308003954]")
+st.caption("Kiều Võ Tâm Như - MSSV: 049308003954")
